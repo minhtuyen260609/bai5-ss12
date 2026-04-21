@@ -1,0 +1,13 @@
+Một số tình huống lỗi nếu cấu hình sai:
+
+1. Sai vị trí ảnh avatar
+   Nếu ảnh không đặt trong thư mục static/images thì trình duyệt không thể truy cập, dẫn đến giao diện không hiển thị ảnh.
+
+2. Sai cấu hình port
+   Nếu không đổi port hoặc bị trùng (ví dụ vẫn dùng 8080 khi đã có app khác chạy), ứng dụng sẽ không khởi động được.
+
+3. Sai context-path
+   Nếu cấu hình sai đường dẫn (ví dụ /med-manager) nhưng truy cập URL không đúng, hệ thống sẽ trả về lỗi 404.
+
+4. Thiếu dependency
+   Nếu không thêm spring-boot-starter-web hoặc validation trong build.gradle, ứng dụng sẽ lỗi khi chạy hoặc thiếu chức năng.

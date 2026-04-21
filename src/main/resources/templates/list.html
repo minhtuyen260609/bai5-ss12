@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Doctor List</h2>
+<a href="/med-manager/doctors/add">Add</a>
+<table border="1">
+    <tr>
+        <th>ID</th><th>Name</th><th>Specialty</th><th>Avatar</th><th>Action</th>
+    </tr>
+    <tr th:each="d : ${doctors}">
+        <td th:text="${d.id}"></td>
+        <td th:text="${d.name}"></td>
+        <td th:text="${d.specialty}"></td>
+        <td><img th:src="@{'/images/' + ${d.avatar}}" width="50"></td>
+        <td><a th:href="@{'/doctors/edit/' + ${d.id}}">Edit</a></td>
+    </tr>
+</table>
+</body>
+</html>
